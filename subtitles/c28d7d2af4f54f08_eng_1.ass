@@ -1,0 +1,465 @@
+[Script Info]
+Title: English (US)
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show_Title,Arial,24,&H00CD9612,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,8,0010,0010,0010,1
+Style: Show_Title_Border,Arial,24,&HFFCD9612,&H000000FF,&H00FEFEFE,&H00000000,-1,0,0,0,100,100,0,0,3,3,0,8,0010,0010,0010,1
+Style: Ep_Title,Times New Roman,18,&H00FFFFFF,&H000000FF,&H8C000000,&H8C000000,-1,0,0,0,100,100,0,0,1,1,1,3,0010,0040,0050,1
+Style: Next_Ep_Title,Times New Roman,26,&H000D165E,&H000000FF,&H00C6E2E4,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,2,0010,0010,0110,1
+Style: sign_1407_3_Tokyo__Present_D,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0090,1
+Style: Signs_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: sign_4961_43_It_hurts,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0010,0010,0000,1
+Style: sign_5362_56_Pain_Nullificati,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00030093,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0218,0218,0000,1
+Style: sign_5389_57__Acquired_,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00030093,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0124,1
+Style: sign_5406_61_Pain,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00140A1A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,4,0060,0522,0000,1
+Style: sign_5406_62_Nullification,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00140A1A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,6,0525,0030,0000,1
+Style: sign_5421_60_Creating_a_body_,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0190,0190,0000,1
+Style: sign_5820_68_Heat_Resistance_,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0080,0400,0155,1
+Style: sign_5820_69_Cold_Resistance,Times New Roman,20,&H00DEDCC4,&H000000FF,&H00400708,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0402,0083,0155,1
+Style: sign_5879_71_Thermal_Fluctuat,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0060,1
+Style: sign_6524_80_Consistency_not_,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00321C1C,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0074,0074,0110,1
+Style: sign_6547_86_Employing_Altern,Arial,20,&H00495962,&H000000FF,&H00B7DFE7,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0173,0173,0235,1
+Style: sign_6571_89_Electric_Current,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00241513,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0159,0159,0000,1
+Style: sign_7648_110_Unique_Skill_Pre,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0152,1
+Style: sign_8749_130_Episode_1__The_S,Times New Roman,18,&H00FFFFFF,&H000000FF,&HB4000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,3,0268,0040,0050,1
+Style: sign_10188_148_Rock,Times New Roman,26,&H00E5F1F0,&H000000FF,&H00160D07,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0329,0245,0180,1
+Style: sign_10805_158_Plant,Times New Roman,24,&H00A8AF72,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0141,0436,0162,1
+Style: sign_10805_159_Intake,Times New Roman,16,&H00ADAB88,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0136,0453,0072,1
+Style: sign_10812_160_Disappear,Times New Roman,18,&H00CCE4E7,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0467,0083,0192,1
+Style: sign_10805_161_Surge,Times New Roman,24,&H0061D077,&H000000FF,&H00A7D648,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0546,0026,0158,1
+Style: sign_12076_176_Manly,Times New Roman,26,&H0004058B,&H000000FF,&H0071B7E4,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0507,0050,0183,1
+Style: sign_12107_177__Self_proclaimed,Times New Roman,22,&H00EBEFFA,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0406,0048,0104,1
+Style: sign_14133_210_Mimicry_Skill,Times New Roman,24,&H00BCDB99,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0100,1
+Style: absorb,Times New Roman,24,&H00BCDB99,&H000000FF,&H00BFD3BD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0100,1
+Style: sign_14850_224_Hipokute_Herbs,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0161,0323,0138,1
+Style: sign_14884_226_A_valuable_herb_,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0145,0305,0182,1
+Style: sign_15043_228_Magicules,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0429,0093,0118,1
+Style: sign_15070_232_Magicules_A_spec,Times New Roman,24,&H00BAC1BF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0079,0079,0150,1
+Style: sign_15241_235_Magical_Beings,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0253,0253,0000,1
+Style: sign_15241_236_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0290,0290,0115,1
+Style: sign_15241_237_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0387,0193,0155,1
+Style: sign_15241_238_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0193,0387,0155,1
+Style: sign_15241_241_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0386,0194,0155,1
+Style: sign_15241_240_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0290,0290,0115,1
+Style: sign_15241_239_Magicules,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0195,0385,0155,1
+Style: sign_15787_250_Affirmative,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0421,0083,0110,1
+Style: sign_16029_256_Potion,Times New Roman,20,&H0092D877,&H000000FF,&H00EFFFE8,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0290,0290,0020,1
+Style: sign_16473_262_Magistone_Ore,Times New Roman,18,&H00E5F1F0,&H000000FF,&H00160D07,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0466,0082,0160,1
+Style: sign_18051_283_____Water_Pressu,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0124,0132,0020,1
+Style: sign_18631_292_Notice_Physical_,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0224,0224,0000,1
+Style: sign_18685_294_Species_Skill_Se,Times New Roman,18,&H00000000,&H000000FF,&H00DEE7EC,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0242,0242,0000,1
+Style: sign_22511_349_Extra_,Times New Roman,28,&H00BAD5D8,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0273,0273,0090,1
+Style: sign_22562_351_Magic_Sense,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00714811,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0266,0266,0000,1
+Style: sign_22696_353_Would_you_like_t,Times New Roman,18,&H00C1D5DA,&H000000FF,&H007B6137,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0164,0164,0136,1
+Style: sign_27703_419_____Absolute_Sev,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,0172,0172,0040,1
+Style: sign_27841_421_Unlimited_Impris,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,0175,0175,0010,1
+Style: sign_28058_425_Summon,Times New Roman,24,&H00FFFFFF,&H000000FF,&H004E2611,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,0426,0109,0147,1
+Style: sign_31457_472___Never_attempt_,Times New Roman,22,&H00FFFFFF,&H000000FF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,1,1,1,2,0210,0220,0080,1
+Style: sign_33977_476_Meeting_the_Gobl,Times New Roman,26,&H00000000,&H000000FF,&H00DDE6EB,&H00000000,0,0,0,0,100,100,0,0,3,2,0,2,0199,0199,0110,1
+Style: sign_6555_88_Employing_Altern,Arial,20,&H00664C4D,&H000000FF,&H00E9F5F7,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0173,0173,0235,1
+Style: sign_8118_119_Sage_will_transf,Times New Roman,24,&H004B4447,&H000000FF,&H00D9E4E5,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0163,0163,0000,1
+Style: sign_18521_288_Pain_Nullificati,Times New Roman,18,&H00000000,&H000000FF,&H00060098,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0243,0243,0000,1
+Style: sign_18533_289_Pain_Nullificati,Times New Roman,18,&H00000000,&H000000FF,&H00DCE8E8,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0243,0243,0000,1
+Style: sign_16480_202_Mimic_Black_Serp,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0197,0197,0105,1
+Style: sign_2170_2_The_Ameldo_River,Times New Roman,20,&H00000000,&H000000FF,&H0093D2DC,&H3C000000,-1,0,0,0,100,100,0,0,3,4,2,2,0010,0010,0100,1
+Style: sign_17935_188_Barren_Lands,Times New Roman,12,&H000C203A,&H000000FF,&H004993AA,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,0010,0010,0171,1
+Style: sign_18332_205_Leader_of_the_Fr,Times New Roman,14,&H00FFFFFF,&H000000FF,&H50000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,0153,0153,0080,1
+Style: sign_31616_375_Charybdis,Times New Roman,28,&H00FFFFFF,&H000000FF,&H50000000,&H50000000,-1,0,0,0,100,100,0,0,1,1,2,2,0248,0248,0144,1
+Style: sign_20685_232_Sirius,Arial,18,&H00FFFFFF,&H000000FF,&H00351B9E,&H002E339B,-1,0,0,0,100,100,0,0,1,2,1,8,0339,0244,0088,1
+Style: sign_20679_220_Sirius,Arial,20,&H00FFFFFF,&H000000FF,&H006B97A9,&H006696A7,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: sign_20679_221_Altair__A_Record,Times New Roman,20,&H00333939,&H000000FF,&H00FCFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0020,1
+Style: sign_17319_145_Use_unique_skill,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0179,0179,0150,1
+Style: sign_33781_381_Preview,Times New Roman,24,&H00FFFFFF,&H000000FF,&H50000000,&H50000000,0,0,0,0,100,100,0,0,1,0,0,8,0045,0505,0065,1
+Style: sign_6095_39_Fire_Awareness,Times New Roman,18,&H00333B39,&H000000FF,&H00F0F7F6,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0256,0256,0018,1
+Style: sign_26561_280_That_Time_I_Got_,Arial,6,&H00C78819,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,9,0116,0353,0136,1
+Style: sign_200_2_Demon_Guy_Crimso(blur2),Times New Roman,15,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,110,110,0,0,1,2,0,2,0010,0010,0105,1
+Style: sign_30547_367_Answer,Times New Roman,40,&H00000049,&H000000FF,&H00B8CFE0,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,5,0245,0245,0000,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.53,0:00:02.64,Main,Soka,0000,0000,0000,,The Elite Four.
+Dialogue: 0,0:00:03.14,0:00:06.72,Main,Soka,0000,0000,0000,,This is what we call the four \Nstrongest warriors in Tempest
+Dialogue: 0,0:00:06.72,0:00:09.94,Main,Soka,0000,0000,0000,,who have been chosen \Nto protect Demon Lord Rimuru!
+Dialogue: 0,0:00:19.56,0:00:21.49,Main,Soka,0000,0000,0000,,Benimaru, Shion, Diablo...
+Dialogue: 0,0:00:22.06,0:00:24.25,Main,Soka,0000,0000,0000,,and the fourth seat \Nwill be claimed by one of
+Dialogue: 0,0:00:24.49,0:00:27.75,Main,Soka,0000,0000,0000,,the fighters who have made \Nit through the preliminaries.
+Dialogue: 0,0:00:28.18,0:00:29.46,Main,Soka,0000,0000,0000,,However!
+Dialogue: 0,0:00:29.46,0:00:33.52,Main,Soka,0000,0000,0000,,Among them are those who joined this \Ntournament to defeat Demon Lord Rimuru!
+Dialogue: 0,0:00:33.81,0:00:36.84,Main,Soka,0000,0000,0000,,Will the winner claim \Na position in the Elite Four
+Dialogue: 0,0:00:37.00,0:00:39.87,Main,Soka,0000,0000,0000,,or simply be added to \NDemon Lord Rimuru's head count?!
+Dialogue: 0,0:00:40.64,0:00:45.03,Main,Soka,0000,0000,0000,,The Tempest Martial Arts \NTournament will now begin!
+Dialogue: 0,0:00:49.21,0:00:51.14,Main,Rimuru,0000,0000,0000,,"Elite Four," huh?
+Dialogue: 0,0:01:55.63,0:02:00.22,Show_Title,Title,0000,0000,0000,,{\fad(2500,1)}That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a {\c&H7E4F0A&}Slime
+Dialogue: 0,0:02:22.49,0:02:27.25,Ep_Title,Title,0000,0000,0000,,{\fad(1425,500)}Episode 69: {\fscx80}The Martial Arts Tournament
+Dialogue: 0,0:02:22.90,0:02:25.54,Flashback - Top,Benimaru,0000,0000,0000,,We're not allowed to join \Nthe martial arts tournament?!
+Dialogue: 0,0:02:25.54,0:02:27.24,Flashback - Top,Shion,0000,0000,0000,,But why, Great Rimuru?!
+Dialogue: 0,0:02:27.50,0:02:30.85,Flashback_Italics,Rimuru,0000,0000,0000,,I mean, if you guys are in it, \Nyou're gonna win.
+Dialogue: 0,0:02:31.20,0:02:32.63,Flashback,Rimuru,0000,0000,0000,,Ah...
+Dialogue: 0,0:02:32.63,0:02:37.05,Flashback,Rimuru,0000,0000,0000,,The truth is, since you three are by far \Nthe strongest of my subordinates,
+Dialogue: 0,0:02:37.05,0:02:41.51,Flashback,Rimuru,0000,0000,0000,,I want to give you positions in the \Nnew group I'm starting up, the Elite Four.
+Dialogue: 0,0:02:41.69,0:02:43.15,Flashback,Shion/Benimaru,0000,0000,0000,,Elite Four?
+Dialogue: 0,0:02:43.15,0:02:45.52,Flashback,Diablo,0000,0000,0000,,It has such a delightful ring to it!
+Dialogue: 0,0:02:45.92,0:02:49.37,Flashback,Rimuru,0000,0000,0000,,But I'm having trouble deciding \Nwho the fourth should be.
+Dialogue: 0,0:02:50.22,0:02:55.52,Flashback,Rimuru,0000,0000,0000,,So I want to give the title to the \None who exposes the true strength
+Dialogue: 0,0:02:55.52,0:02:59.11,Flashback,Rimuru,0000,0000,0000,,of Hero Masayuki and wins \Nthe martial arts tournament.
+Dialogue: 0,0:02:59.68,0:03:00.86,Flashback,Shion,0000,0000,0000,,I see!
+Dialogue: 0,0:03:01.13,0:03:02.72,Flashback,Shion,0000,0000,0000,,So that's what you had in mind!
+Dialogue: 0,0:03:04.97,0:03:09.16,Italics,Rimuru,0000,0000,0000,,I just came up with it on the fly \Nto keep them out of the tournament...
+Dialogue: 0,0:03:09.43,0:03:11.54,Italics,Rimuru,0000,0000,0000,,but it seems to have turned \Ninto a big thing.
+Dialogue: 0,0:03:12.24,0:03:16.74,Main,Soka,0000,0000,0000,,I, Soka, will be your host \Nfor today's event.
+Dialogue: 0,0:03:17.85,0:03:22.51,Main,Soka,0000,0000,0000,,I will now introduce the six fighters who \Nmade it through yesterday's preliminaries!
+Dialogue: 0,0:03:25.41,0:03:29.37,Main,Soka,0000,0000,0000,,First up is our most popular participant:
+Dialogue: 0,0:03:29.37,0:03:34.63,Main,Soka,0000,0000,0000,,The young Hero, Masayuki!
+Dialogue: 0,0:03:39.53,0:03:40.69,Main,Alice,0000,0000,0000,,What are those?!
+Dialogue: 0,0:03:40.69,0:03:42.52,Main,Kenya,0000,0000,0000,,There are pictures floating in the sky!
+Dialogue: 0,0:03:43.68,0:03:45.49,Main,Gazel,0000,0000,0000,,Light magic, eh?
+Dialogue: 0,0:03:45.71,0:03:47.53,Main,Gazel,0000,0000,0000,,Wouldn't have thought to use it that way.
+Dialogue: 0,0:03:52.31,0:03:54.88,Main,Soka,0000,0000,0000,,None have witnessed his \Nmagnificent swordsmanship,
+Dialogue: 0,0:03:54.88,0:03:59.92,Main,Soka,0000,0000,0000,,because the very moment he draws steel, \Nhis opponent is already dead!
+Dialogue: 0,0:04:00.22,0:04:03.12,Main,Soka,0000,0000,0000,,Masayuki!
+Dialogue: 0,0:04:03.12,0:04:07.25,Main,Soka,0000,0000,0000,,Revel in how lucky you are \Nto behold his brave countenance!
+Dialogue: 0,0:04:08.39,0:04:11.14,Main,Rimuru,0000,0000,0000,,No one has witnessed his swordsmanship?
+Dialogue: 0,0:04:11.14,0:04:14.23,Main,Rimuru,0000,0000,0000,,How did he get this far \Nin the tournament, then?
+Dialogue: 0,0:04:14.72,0:04:19.68,Main,Soei,0000,0000,0000,,Well, I was unable to discern his true \Nability in yesterday's preliminaries.
+Dialogue: 0,0:04:19.68,0:04:20.23,Main,Rimuru,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:20.45,0:04:23.95,Main,Soka,0000,0000,0000,,And our second fighter is \Na seasoned warrior: Jinrai!
+Dialogue: 0,0:04:23.95,0:04:25.61,Main,Soka,0000,0000,0000,,Also known as the Mad Wolf,
+Dialogue: 0,0:04:25.61,0:04:28.24,Main,Soka,0000,0000,0000,,he is Hero Masayuki's right-hand man!
+Dialogue: 0,0:04:28.24,0:04:29.63,Main,Soei,0000,0000,0000,,Because of him.
+Dialogue: 0,0:04:29.84,0:04:32.24,Main,Soei,0000,0000,0000,,That man, a companion of Masayuki's,
+Dialogue: 0,0:04:32.24,0:04:34.33,Main,Soei,0000,0000,0000,,mowed down the competition in the
+Dialogue: 0,0:04:34.33,0:04:36.75,Main,Soei,0000,0000,0000,,preliminaries and gave \Nhis victory to the Hero.
+Dialogue: 0,0:04:37.43,0:04:41.70,Main,Soai,0000,0000,0000,,That's how Masayuki won his way to \Nthe top without even drawing his sword.
+Dialogue: 0,0:04:42.47,0:04:46.26,Main,Rimuru,0000,0000,0000,,So we still don't know what \Nthe Hero's really capable of, huh?
+Dialogue: 0,0:04:46.80,0:04:49.94,Main - Top,Soka,0000,0000,0000,,Third, the Flowing Swordsman: Gaiye!
+Dialogue: 0,0:04:49.94,0:04:51.65,Main,Soka,0000,0000,0000,,Amid a vibrant rain of blood,
+Dialogue: 0,0:04:51.65,0:04:55.27,Main - Top,Soka,0000,0000,0000,,the graceful beauty of his movements \Nwill capture the hearts of all onlookers!
+Dialogue: 0,0:04:56.27,0:04:57.28,Main,Soka,0000,0000,0000,,Our fourth fighter:
+Dialogue: 0,0:04:57.28,0:04:59.52,Main - Top,Soka,0000,0000,0000,,Bovix, head of the Bovoids!
+Dialogue: 0,0:04:59.52,0:05:02.49,Main - Top,Soka,0000,0000,0000,,And fifth, Bovix's eternal rival:
+Dialogue: 0,0:05:02.49,0:05:04.78,Main - Top,Soka,0000,0000,0000,,Equix, head of the Equinoids!
+Dialogue: 0,0:05:05.08,0:05:09.95,Main,Rimuru,0000,0000,0000,,Aren't those the guys I named so \NI could make them dungeon bosses?
+Dialogue: 0,0:05:09.95,0:05:10.44,Main,Soei,0000,0000,0000,,Yes.
+Dialogue: 0,0:05:10.94,0:05:14.00,Main,Soei,0000,0000,0000,,They entered the preliminaries at the last \Nminute in hopes of joining the Elite Four,
+Dialogue: 0,0:05:14.00,0:05:17.79,Main,Soei,0000,0000,0000,,and they mowed down all the monsters \Naround them to win their way to the top.
+Dialogue: 0,0:05:18.04,0:05:23.16,Main,Soka,0000,0000,0000,,These two brawny beasts will be among the \Nbosses in the new dungeon opening tomorrow!
+Dialogue: 0,0:05:23.16,0:05:25.08,Main,Soka,0000,0000,0000,,Those of you who feel confident enough,
+Dialogue: 0,0:05:25.08,0:05:29.80,Main,Soka,0000,0000,0000,,check out the dungeon where they \Nawait in search of wealth and glory!
+Dialogue: 0,0:05:29.80,0:05:32.36,Main,Rimuru,0000,0000,0000,,She's even plugging the dungeon for us.
+Dialogue: 0,0:05:32.36,0:05:34.44,Main,Rimuru,0000,0000,0000,,That Soka's really something!
+Dialogue: 0,0:05:35.37,0:05:39.50,Main,Soka,0000,0000,0000,,Next, the mysterious \Nmasked man who showed us
+Dialogue: 0,0:05:39.50,0:05:41.95,Main,Soka,0000,0000,0000,,his incredible strength \Nin yesterday's preliminaries!
+Dialogue: 0,0:05:42.51,0:05:45.53,Main,Soka,0000,0000,0000,,Is he a hero of justice \Nor a servant of evil?
+Dialogue: 0,0:05:45.88,0:05:50.71,Main - Top,Soka,0000,0000,0000,,Lion Mask!
+Dialogue: 0,0:05:52.23,0:05:54.20,Main,Rimuru,0000,0000,0000,,S-Soei, is that...
+Dialogue: 0,0:05:54.20,0:05:57.20,Main,Soei,0000,0000,0000,,There is no doubt. It must be him.
+Dialogue: 0,0:05:57.45,0:05:58.40,Main,Soka,0000,0000,0000,,What's this?
+Dialogue: 0,0:05:58.40,0:06:00.91,Main,Soka,0000,0000,0000,,We have a message \Nfrom an anonymous individual.
+Dialogue: 0,0:06:01.43,0:06:04.88,Main,Soka,0000,0000,0000,,"Lion Mask, do your best in my place!
+Dialogue: 0,0:06:04.88,0:06:08.75,Main,Soka,0000,0000,0000,,As I'm sure you know, you can't \Nlet your identity be exposed!
+Dialogue: 0,0:06:09.11,0:06:11.24,Main,Soka,0000,0000,0000,,Well, I wish you luck!"
+Dialogue: 0,0:06:11.67,0:06:12.97,Main,Soka,0000,0000,0000,,So it says.
+Dialogue: 0,0:06:14.41,0:06:18.97,Main,Rimuru,0000,0000,0000,,Wait, did Milim seriously send \None of her men in her place?
+Dialogue: 0,0:06:19.32,0:06:21.05,Main,Soka,0000,0000,0000,,Now that these six have been introduced,
+Dialogue: 0,0:06:21.05,0:06:23.64,Main,Soka,0000,0000,0000,,only our two special \Nguest participants remain:
+Dialogue: 0,0:06:24.04,0:06:28.48,Main,Soka,0000,0000,0000,,the two true warriors said to be closest \Nto the level of the Elite Four!
+Dialogue: 0,0:06:28.92,0:06:33.95,Main,Soka,0000,0000,0000,,First, our very own head soldier: Gobta!
+Dialogue: 0,0:06:33.95,0:06:39.75,Main,Soka,0000,0000,0000,,The genius, elite warrior whose \Nnihilistic mask is admired by many!
+Dialogue: 0,0:06:40.05,0:06:43.75,Main,Gobta,0000,0000,0000,,When did I get entered in this, exactly?
+Dialogue: 0,0:06:43.95,0:06:47.29,Main,Rimuru,0000,0000,0000,,Jeez, Soka, go easy \Non the backhanded compliments.
+Dialogue: 0,0:06:47.29,0:06:49.91,Main,Rimuru,0000,0000,0000,,I mean, calling Gobta \N"nihilistic" and a "genius"?
+Dialogue: 0,0:06:51.91,0:06:52.53,Main,Rimuru,0000,0000,0000,,Hm?
+Dialogue: 0,0:06:52.76,0:06:55.12,Main,Rimuru,0000,0000,0000,,Were you about to say \Nsomething, Raphael-san?
+Dialogue: 0,0:06:56.10,0:06:58.01,Main,Soka,0000,0000,0000,,And that does it for the opening acts.
+Dialogue: 0,0:06:58.34,0:07:01.61,Main,Soka,0000,0000,0000,,It's time to bring out number eight, \Nour star participant!
+Dialogue: 0,0:07:02.01,0:07:05.43,Main,Soka,0000,0000,0000,,Tempest's guardian god, \Nboasting impenetrable defense:
+Dialogue: 0,0:07:05.81,0:07:11.61,Main,Soka,0000,0000,0000,,the High Orc savior, Geld!
+Dialogue: 0,0:07:12.09,0:07:15.03,Main,Soka,0000,0000,0000,,And now all our participants \Nhave taken the stage!
+Dialogue: 0,0:07:15.03,0:07:17.46,Main,Soka,0000,0000,0000,,Who will lay claim to the glory of victory?
+Dialogue: 0,0:07:17.82,0:07:21.66,Main,Soka,0000,0000,0000,,Great Rimuru will now honor us \Nwith his opening speech.
+Dialogue: 0,0:07:40.83,0:07:41.98,Main,Gail,0000,0000,0000,,Sensei!
+Dialogue: 0,0:07:41.98,0:07:43.19,Main,Kenya,0000,0000,0000,,Awesome!
+Dialogue: 0,0:07:45.21,0:07:46.19,Main,Rimuru,0000,0000,0000,,Everyone,
+Dialogue: 0,0:07:46.45,0:07:50.49,Main,Rimuru,0000,0000,0000,,if you come through today's \Ncompetition and win the final tomorrow,
+Dialogue: 0,0:07:50.49,0:07:53.39,Main,Rimuru,0000,0000,0000,,I will grant you our nation's highest honor.
+Dialogue: 0,0:07:53.78,0:07:57.20,Main,Rimuru,0000,0000,0000,,The final seat in the Elite Four \Nand the right to challenge me
+Dialogue: 0,0:07:57.20,0:07:59.20,Main,Rimuru,0000,0000,0000,,are all yours if you win.
+Dialogue: 0,0:07:59.92,0:08:01.70,Main,Rimuru,0000,0000,0000,,So give it all you've got!
+Dialogue: 0,0:08:09.70,0:08:11.72,Main,Soka,0000,0000,0000,,Hero Masayuki draws number 3!
+Dialogue: 0,0:08:11.72,0:08:14.72,Main,Soka,0000,0000,0000,,Now all the brackets have been confirmed.
+Dialogue: 0,0:08:14.72,0:08:16.72,Main,Rimuru,0000,0000,0000,,Wh-What the heck is going on?!
+Dialogue: 0,0:08:17.12,0:08:19.67,Italics,Rimuru,0000,0000,0000,,He's up against his buddy \NJinrai in the first round,
+Dialogue: 0,0:08:19.67,0:08:22.36,Italics,Rimuru,0000,0000,0000,,and the other match-ups \Nare powerhouse duels, too.
+Dialogue: 0,0:08:22.36,0:08:24.72,Italics,Rimuru,0000,0000,0000,,Masayuki has an obvious advantage here!
+Dialogue: 0,0:08:25.16,0:08:28.58,Italics,Rimuru,0000,0000,0000,,Now we'll never get to \Nsee what he's really capable of!
+Dialogue: 0,0:08:29.20,0:08:32.65,Italics,Rimuru,0000,0000,0000,,Did that damned Masayuki \Nmanipulate fate somehow?
+Dialogue: 0,0:08:32.85,0:08:36.24,Main,Soka,0000,0000,0000,,Now, let's get right to the first round!
+Dialogue: 0,0:08:36.63,0:08:38.71,Main,Soka,0000,0000,0000,,How will this fateful match-up end?!
+Dialogue: 0,0:08:38.71,0:08:41.49,Main,Soka,0000,0000,0000,,Round 1 is Bovix versus Equix!
+Dialogue: 0,0:08:41.64,0:08:44.49,Main,Bovix,0000,0000,0000,,Our long, long rivalry ends today.
+Dialogue: 0,0:08:44.49,0:08:47.00,Main,Bovix,0000,0000,0000,,Prepare yourself, Equix!
+Dialogue: 0,0:08:47.00,0:08:51.98,Main,Equix,0000,0000,0000,,It is I who will become one of \NHis Majesty Rimuru's Elite Four!
+Dialogue: 0,0:08:51.98,0:08:56.76,Main,Equix,0000,0000,0000,,You may as well seclude yourself \Nin the dungeon and retire, Bovix!
+Dialogue: 0,0:08:57.04,0:08:59.26,Main,Soka,0000,0000,0000,,Now... begin!
+Dialogue: 0,0:09:07.60,0:09:11.83,Main,Bovix,0000,0000,0000,,I have the extra skill that \NGreat Rimuru bestowed upon me:
+Dialogue: 0,0:09:11.83,0:09:13.87,Main,Bovix,0000,0000,0000,,Ultraspeed Regeneration!
+Dialogue: 0,0:09:15.50,0:09:16.56,Main,Equix,0000,0000,0000,,So what?!
+Dialogue: 0,0:09:16.56,0:09:19.32,Main,Equix,0000,0000,0000,,In the face of the \NMagic Jamming skill he gave me,
+Dialogue: 0,0:09:19.32,0:09:21.25,Main,Equix,0000,0000,0000,,your attacks are powerless!
+Dialogue: 0,0:09:21.25,0:09:23.72,Main,Soka,0000,0000,0000,,What a tremendous clash!
+Dialogue: 0,0:09:23.72,0:09:26.96,Main,Soka,0000,0000,0000,,Now this is a true battle \Nbetween two A-rank monsters!
+Dialogue: 0,0:09:29.08,0:09:31.17,Main,Bovix,0000,0000,0000,,This ends it!
+Dialogue: 0,0:09:34.97,0:09:36.10,Main,Equix,0000,0000,0000,,Gotcha.
+Dialogue: 0,0:09:36.72,0:09:37.30,Main,Bovix,0000,0000,0000,,What?!
+Dialogue: 0,0:09:37.44,0:09:38.49,Main,Equix,0000,0000,0000,,Die!
+Dialogue: 0,0:09:38.49,0:09:41.38,Main,Equix,0000,0000,0000,,Horse Ultra Spear!
+Dialogue: 0,0:09:47.87,0:09:49.20,Main,Bovix,0000,0000,0000,,Not good enough!
+Dialogue: 0,0:09:49.20,0:09:50.89,Main,Equix,0000,0000,0000,,What?!
+Dialogue: 0,0:09:50.89,0:09:54.16,Main,Bovix,0000,0000,0000,,Take this! Lightning Horn!
+Dialogue: 0,0:10:01.81,0:10:02.91,Main,Diablo,0000,0000,0000,,The match is over!
+Dialogue: 0,0:10:03.40,0:10:05.34,Main,Diablo,0000,0000,0000,,The winner is Bovix!
+Dialogue: 0,0:10:06.17,0:10:07.41,Main,Bovix,0000,0000,0000,,I...
+Dialogue: 0,0:10:07.41,0:10:09.92,Main,Bovix,0000,0000,0000,,win!
+Dialogue: 0,0:10:10.28,0:10:12.92,Main,Equix,0000,0000,0000,,Whatever! I'll win next time!
+Dialogue: 0,0:10:12.92,0:10:14.06,Main,Soka,0000,0000,0000,,Look at that!
+Dialogue: 0,0:10:14.06,0:10:15.84,Main,Soka,0000,0000,0000,,Despite all the wounds he received,
+Dialogue: 0,0:10:15.84,0:10:18.04,Main,Soka,0000,0000,0000,,he's already started regenerating!
+Dialogue: 0,0:10:18.04,0:10:20.06,Main,Soka,0000,0000,0000,,This is the true talent of an A-ranker!
+Dialogue: 0,0:10:20.41,0:10:24.44,Main,Soka,0000,0000,0000,,They will indeed make \Nexcellent dungeon bosses!
+Dialogue: 0,0:10:27.42,0:10:29.51,Main,Soka,0000,0000,0000,,Now, on to the second round:
+Dialogue: 0,0:10:30.11,0:10:31.36,Main,Soka,0000,0000,0000,,Hero Masayuki versus—
+Dialogue: 0,0:10:31.36,0:10:34.11,Main,Jinrai,0000,0000,0000,,The winner is Hero Masayuki.
+Dialogue: 0,0:10:34.37,0:10:35.44,Main,Soka,0000,0000,0000,,What's this?!
+Dialogue: 0,0:10:35.44,0:10:38.17,Main,Soka,0000,0000,0000,,Jinrai the Mad Wolf has thrown the match!
+Dialogue: 0,0:10:38.17,0:10:40.52,Main,Soka,0000,0000,0000,,Hero Masayuki wins by default!
+Dialogue: 0,0:10:40.52,0:10:42.08,Main,SpectatorA,0000,0000,0000,,Fantastic!
+Dialogue: 0,0:10:42.08,0:10:44.03,Main,SpectatorD,0000,0000,0000,,Yay! He won by default!
+Dialogue: 0,0:10:44.03,0:10:46.04,Main,Alice,0000,0000,0000,,Leave it to Master Masayuki!
+Dialogue: 0,0:10:46.80,0:10:48.04,Main,Rimuru,0000,0000,0000,,I don't get it.
+Dialogue: 0,0:10:50.84,0:10:53.60,Main,Soka,0000,0000,0000,,Now, let's move on to the third round:
+Dialogue: 0,0:10:53.60,0:10:57.04,Main,Soka,0000,0000,0000,,the Flowing Swordsman, Gaiye, versus Gobta!
+Dialogue: 0,0:11:00.99,0:11:01.98,Main,Gaiye,0000,0000,0000,,Demon Lord!
+Dialogue: 0,0:11:01.98,0:11:04.72,Main,Gaiye,0000,0000,0000,,I am stronger than \Nthe hero you just witnessed!
+Dialogue: 0,0:11:04.72,0:11:07.40,Main,Gaiye,0000,0000,0000,,When I win, you will fight me!
+Dialogue: 0,0:11:09.03,0:11:09.65,Main,Rimuru,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:11.48,0:11:15.99,Main,Gaiye,0000,0000,0000,,Both the Hero and the \NDemon Lord shall grovel before me!
+Dialogue: 0,0:11:15.99,0:11:18.68,Main,Diablo,0000,0000,0000,,Such insolence toward \NGreat Rimuru will not be tolerated.
+Dialogue: 0,0:11:18.68,0:11:21.04,Main,Soka,0000,0000,0000,,L-Lord Diablo, you're a judge!
+Dialogue: 0,0:11:21.04,0:11:23.11,Main,Soka,0000,0000,0000,,Let's just let Gobta handle this.
+Dialogue: 0,0:11:23.57,0:11:25.40,Main,Soka,0000,0000,0000,,Now... begin!
+Dialogue: 0,0:11:28.88,0:11:31.80,Main,Soka,0000,0000,0000,,Gaiye leads with a fierce\Nattack right off the bat!
+Dialogue: 0,0:11:31.80,0:11:34.51,Main,Soka,0000,0000,0000,,They don't call him the \NFlowing Swordsman for nothing!
+Dialogue: 0,0:11:36.42,0:11:37.25,Main,Gaiye,0000,0000,0000,,It's over!
+Dialogue: 0,0:11:38.43,0:11:39.33,Main,Gaiye,0000,0000,0000,,What?!
+Dialogue: 0,0:11:39.56,0:11:42.04,Main,Gaiye,0000,0000,0000,,That armor is too great for a wimp like you!
+Dialogue: 0,0:11:43.39,0:11:44.97,Main,Gobta,0000,0000,0000,,You're way too fast!
+Dialogue: 0,0:11:45.32,0:11:46.09,Main,Gaiye,0000,0000,0000,,You won't get away!
+Dialogue: 0,0:11:49.56,0:11:52.23,Main,Gaiye,0000,0000,0000,,Keep running around like \Na clumsy, little wimp!
+Dialogue: 0,0:11:53.59,0:11:57.24,Main,Shion,0000,0000,0000,,Is he trying to make \Na laughingstock of Gobta?
+Dialogue: 0,0:11:57.24,0:11:59.04,Main,Shion,0000,0000,0000,,I don't like it at all.
+Dialogue: 0,0:11:59.04,0:12:03.29,Main,Rimuru,0000,0000,0000,,I'd like to see Gobta try \Na little harder instead of just running.
+Dialogue: 0,0:12:03.29,0:12:04.01,Main,Soei,0000,0000,0000,,And yet...
+Dialogue: 0,0:12:04.42,0:12:06.04,Main,Soei,0000,0000,0000,,Gobta is watching closely.
+Dialogue: 0,0:12:06.30,0:12:08.60,Main,Soei,0000,0000,0000,,If he couldn't see his \Nopponent's sword movements,
+Dialogue: 0,0:12:08.60,0:12:11.19,Main,Soei,0000,0000,0000,,he wouldn't be able to \Nkeep escaping them like that.
+Dialogue: 0,0:12:11.40,0:12:12.40,Main,Rimuru,0000,0000,0000,,Huh...
+Dialogue: 0,0:12:13.90,0:12:15.31,Main,Rimuru,0000,0000,0000,,Gobta!
+Dialogue: 0,0:12:16.21,0:12:19.35,Main,Rimuru,0000,0000,0000,,Show us what you've got and beat this dude!
+Dialogue: 0,0:12:19.35,0:12:23.90,Main,Rimuru,0000,0000,0000,,If you win, I'll give you \Nthat new fishing rod you wanted!
+Dialogue: 0,0:12:23.90,0:12:26.09,Main,Gobta,0000,0000,0000,,F-For real?!
+Dialogue: 0,0:12:27.55,0:12:30.09,Main,Gobta,0000,0000,0000,,Then I'll show you the ace up my sleeve!
+Dialogue: 0,0:12:31.75,0:12:34.39,Main,Gaiye,0000,0000,0000,,A wimp like you is unworthy of such bravado!
+Dialogue: 0,0:12:34.70,0:12:37.54,Main,Gobta,0000,0000,0000,,Summon! Come forth!
+Dialogue: 0,0:12:38.53,0:12:40.48,Main,Gaiye,0000,0000,0000,,Hah! Summoning, eh?
+Dialogue: 0,0:12:40.48,0:12:42.87,Main,Gaiye,0000,0000,0000,,But Black Fang is no match for—
+Dialogue: 0,0:12:50.34,0:12:51.66,Main,Diablo,0000,0000,0000,,The match is over!
+Dialogue: 0,0:12:51.93,0:12:55.00,Main,Soka,0000,0000,0000,,The winner is Gobta!
+Dialogue: 0,0:12:52.72,0:12:55.00,Main,Gobta,0000,0000,0000,,Yeah! I did it!
+Dialogue: 0,0:12:55.37,0:12:59.10,Main,Soka,0000,0000,0000,,He knocked Gaiye unconscious \Nwith a single, glorious blow!
+Dialogue: 0,0:13:00.96,0:13:03.17,Main,Gobta,0000,0000,0000,,Huh? Why is Ranga there?
+Dialogue: 0,0:13:03.58,0:13:05.05,Main,Rimuru,0000,0000,0000,,Silly Ranga.
+Dialogue: 0,0:13:05.05,0:13:09.18,Main,Rimuru,0000,0000,0000,,He wanted to join in so bad, he forced \Nhis way into Gobta's summoning magic.
+Dialogue: 0,0:13:15.03,0:13:17.12,Main,Soka,0000,0000,0000,,The heated battles in this \Ncolosseum aren't cooling down yet!
+Dialogue: 0,0:13:17.12,0:13:20.91,Main,Soka,0000,0000,0000,,Our fourth battle is a highly anticipated \Nmatch-up that's sure to be intense:
+Dialogue: 0,0:13:21.16,0:13:24.32,Main,Soka,0000,0000,0000,,Lion Mask versus Geld!
+Dialogue: 0,0:13:30.64,0:13:33.17,Main,Soka,0000,0000,0000,,Th-This is definitely a fierce match!
+Dialogue: 0,0:13:33.17,0:13:35.38,Main,Soka,0000,0000,0000,,Lion Mask's sharp edge \Nand sheer number of blows
+Dialogue: 0,0:13:35.78,0:13:38.76,Main,Soka,0000,0000,0000,,versus Geld's impenetrable defense \Nand massively heavy blows!
+Dialogue: 0,0:13:38.76,0:13:41.00,Main,Soka,0000,0000,0000,,We can't take our eyes off \Nthis battle for even a second!
+Dialogue: 0,0:13:42.43,0:13:44.22,Main,Lion Mask,0000,0000,0000,,Well, aren't we having fun?!
+Dialogue: 0,0:13:44.45,0:13:48.64,Main,Lion Mask,0000,0000,0000,,You're just taking my hits \Nlike they're a gentle breeze!
+Dialogue: 0,0:13:49.44,0:13:51.60,Main,Geld,0000,0000,0000,,I'm the one who'd like to complain!
+Dialogue: 0,0:13:54.89,0:13:57.90,Main,Soka,0000,0000,0000,,It's a clash of techniques and strengths!
+Dialogue: 0,0:13:57.90,0:13:59.48,Main,Soka,0000,0000,0000,,Neither is yielding a single step!
+Dialogue: 0,0:13:59.63,0:14:01.09,Main,Kenya,0000,0000,0000,,W-Wow!
+Dialogue: 0,0:14:01.09,0:14:03.23,Main,Gail,0000,0000,0000,,I've never seen a fight like this before!
+Dialogue: 0,0:14:06.50,0:14:09.00,Main,Tiss,0000,0000,0000,,You can do it, Lion Mask!
+Dialogue: 0,0:14:10.84,0:14:14.52,Main,Lion Mask,0000,0000,0000,,I'm impressed you've held \Nout this long against me.
+Dialogue: 0,0:14:14.92,0:14:16.12,Main,Lion Mask,0000,0000,0000,,My compliments.
+Dialogue: 0,0:14:17.03,0:14:18.25,Main,Geld,0000,0000,0000,,What an honor.
+Dialogue: 0,0:14:18.70,0:14:21.01,Main,Lion Mask,0000,0000,0000,,But I must ask you one thing.
+Dialogue: 0,0:14:21.54,0:14:23.92,Main,Lion Mask,0000,0000,0000,,Why don't you use your skills?
+Dialogue: 0,0:14:26.27,0:14:29.01,Main,Geld,0000,0000,0000,,Because you won't show me \Nyour true identity.
+Dialogue: 0,0:14:34.37,0:14:35.64,Main,Lion Mask,0000,0000,0000,,I see!
+Dialogue: 0,0:14:35.64,0:14:39.89,Main,Lion Mask,0000,0000,0000,,You wanted to win by fighting \Non the same terms as me!
+Dialogue: 0,0:14:40.26,0:14:41.68,Main,Lion Mask,0000,0000,0000,,How amusing!
+Dialogue: 0,0:14:42.58,0:14:45.01,Main,Lion Mask,0000,0000,0000,,I can't use Beast Transformation,
+Dialogue: 0,0:14:45.01,0:14:48.24,Main,Lion Mask,0000,0000,0000,,but out of respect for your spirit, \NI'll show you one of my true abilities.
+Dialogue: 0,0:14:55.79,0:14:57.32,Main,Lion Mask,0000,0000,0000,,Roaring Lion Punch!
+Dialogue: 0,0:15:08.31,0:15:11.69,Main,Geld,0000,0000,0000,,W-Well done...
+Dialogue: 0,0:15:15.31,0:15:16.40,Main,Diablo,0000,0000,0000,,The match is over.
+Dialogue: 0,0:15:17.33,0:15:19.85,Main,Soka,0000,0000,0000,,Their very long match has ended at last!
+Dialogue: 0,0:15:20.15,0:15:23.14,Main,Soka,0000,0000,0000,,The winner of this intense \Nbattle is Lion Mask!
+Dialogue: 0,0:15:23.92,0:15:25.82,Main,Lion Mask,0000,0000,0000,,You should feel proud, Geld.
+Dialogue: 0,0:15:26.29,0:15:31.40,Main,Lion Mask,0000,0000,0000,,You're still standing after being hit \Nwith my secret technique, Roaring Lion Punch.
+Dialogue: 0,0:15:32.71,0:15:36.72,Main,Geld,0000,0000,0000,,I hope to fight you in earnest one day.
+Dialogue: 0,0:15:37.17,0:15:38.28,Main,Lion Mask,0000,0000,0000,,I feel the same.
+Dialogue: 0,0:15:38.49,0:15:41.42,Main,Lion Mask,0000,0000,0000,,I haven't had such a \Nfun scrap in a long time.
+Dialogue: 0,0:15:51.83,0:15:56.92,Main,Soka,0000,0000,0000,,And now the winners thus far will fight \Nto advance to the final round.
+Dialogue: 0,0:15:57.42,0:16:01.43,Main,Soka,0000,0000,0000,,The damage and exhaustion they incurred \Nwill likely determine their outcomes.
+Dialogue: 0,0:16:01.77,0:16:06.98,Main,Soka,0000,0000,0000,,Now for the fifth match: \NHero Masayuki versus Bovix!
+Dialogue: 0,0:16:06.98,0:16:08.99,Main,Masayuki,0000,0000,0000,,Yes, as she said.
+Dialogue: 0,0:16:08.99,0:16:09.56,Main,Soka,0000,0000,0000,,Huh?
+Dialogue: 0,0:16:09.92,0:16:13.32,Main,Masayuki,0000,0000,0000,,You put up an incredible fight earlier.
+Dialogue: 0,0:16:13.61,0:16:16.49,Main,Bovix,0000,0000,0000,,Huh? Th-Thanks...
+Dialogue: 0,0:16:16.86,0:16:18.72,Main,Masayuki,0000,0000,0000,,And that's why it's such a shame.
+Dialogue: 0,0:16:18.96,0:16:23.03,Main,Masayuki,0000,0000,0000,,Now that you've used up \Nmost of your strength,
+Dialogue: 0,0:16:23.03,0:16:24.29,Main,Masayuki,0000,0000,0000,,I'll probably win.
+Dialogue: 0,0:16:24.49,0:16:25.54,Main,Bovix,0000,0000,0000,,What?!
+Dialogue: 0,0:16:25.99,0:16:29.07,Main,Masayuki,0000,0000,0000,,But if I were fighting you \Nat your full strength...
+Dialogue: 0,0:16:29.52,0:16:32.72,Main,Masayuki,0000,0000,0000,,And if we were in the labyrinth, \Nwhere you have an advantage...
+Dialogue: 0,0:16:33.22,0:16:35.05,Main,Rimuru,0000,0000,0000,,Wait, don't tell me...
+Dialogue: 0,0:16:35.67,0:16:39.17,Main,Masayuki,0000,0000,0000,,I plan to take on the dungeon myself later.
+Dialogue: 0,0:16:39.60,0:16:41.26,Main,Masayuki,0000,0000,0000,,The one where you'll be waiting.
+Dialogue: 0,0:16:41.69,0:16:47.76,Main,Masayuki,0000,0000,0000,,So what do you say we have our fight then, \Nwhen you're at your full strength?
+Dialogue: 0,0:16:55.53,0:16:57.75,Main,Bovix,0000,0000,0000,,You are exactly right!
+Dialogue: 0,0:16:57.98,0:17:00.79,Main,Bovix,0000,0000,0000,,I won the fight with Equix by a hair,
+Dialogue: 0,0:17:00.79,0:17:02.79,Main,Bovix,0000,0000,0000,,and now I have no reserves left.
+Dialogue: 0,0:17:04.98,0:17:06.02,Main,Bovix,0000,0000,0000,,Very well!
+Dialogue: 0,0:17:06.02,0:17:10.10,Main,Bovix,0000,0000,0000,,I will believe what you say \Nand wait for you in the labyrinth.
+Dialogue: 0,0:17:12.04,0:17:14.15,Main,Soka,0000,0000,0000,,He's... He's withdrawn!
+Dialogue: 0,0:17:14.15,0:17:18.06,Main,Soka,0000,0000,0000,,Bovix has handed the win to Hero Masayuki!
+Dialogue: 0,0:17:18.42,0:17:19.43,Main,Rimuru,0000,0000,0000,,I knew it.
+Dialogue: 0,0:17:19.80,0:17:22.44,Main,SpectatorJ,0000,0000,0000,,He took pity on his wounded opponent!
+Dialogue: 0,0:17:22.44,0:17:24.32,Main,SpectatorJ,0000,0000,0000,,What a compassionate man!
+Dialogue: 0,0:17:24.32,0:17:26.32,Main,Alice,0000,0000,0000,,That's my Master Masayuki!
+Dialogue: 0,0:17:26.55,0:17:32.20,Main,Crowd,0000,0000,0000,,Masayuki! Masayuki! Masayuki!
+Dialogue: 0,0:17:33.04,0:17:36.41,Main,Rimuru,0000,0000,0000,,Wait, why are they treating this \Nlike some heartwarming story?
+Dialogue: 0,0:17:36.41,0:17:39.57,Main,Rimuru,0000,0000,0000,,Is this that "hero's charisma" \NI keep hearing about?
+Dialogue: 0,0:17:49.89,0:17:50.74,Main,Rimuru,0000,0000,0000,,I don't get it.
+Dialogue: 0,0:17:52.14,0:17:55.34,Main,Soka,0000,0000,0000,,And now it's time \Nfor the final match of the day!
+Dialogue: 0,0:17:55.74,0:17:59.60,Main,Soka,0000,0000,0000,,The masked beast who won his \Nfierce battle earlier, Lion Mask,
+Dialogue: 0,0:17:59.60,0:18:03.84,Main,Soka,0000,0000,0000,,versus the young warrior whose \Nquick wit led him to victory, Gobta!
+Dialogue: 0,0:18:03.84,0:18:07.64,Main,Soka,0000,0000,0000,,Which one will advance to tomorrow's final?!
+Dialogue: 0,0:18:07.88,0:18:10.53,Main,SpectatorD,0000,0000,0000,,There he is! Lion Mask!
+Dialogue: 0,0:18:10.53,0:18:12.48,Main,SpectatorE,0000,0000,0000,,Give us another incredible \Nfight like last time!
+Dialogue: 0,0:18:12.63,0:18:14.36,Main,SpectatorF,0000,0000,0000,,Good luck to you, too, Gobta!
+Dialogue: 0,0:18:14.36,0:18:16.26,Main,SpectatorG,0000,0000,0000,,No running away this time!
+Dialogue: 0,0:18:16.62,0:18:19.91,Main,Gobta,0000,0000,0000,,You promised a new fishing \Nrod if I win! Don't forget!
+Dialogue: 0,0:18:20.28,0:18:23.11,Main,Rimuru,0000,0000,0000,,Yeah, it's the latest model \Nwith a reinforced reel!
+Dialogue: 0,0:18:23.36,0:18:25.09,Main,Rimuru,0000,0000,0000,,So you'd better win!
+Dialogue: 0,0:18:25.79,0:18:28.00,Main,Rimuru,0000,0000,0000,,Of course, I know it's gonna be Carrio—
+Dialogue: 0,0:18:28.25,0:18:31.25,Main,Rimuru,0000,0000,0000,,I mean, Lion Mask who wins.
+Dialogue: 0,0:18:31.53,0:18:35.76,Main,Rimuru,0000,0000,0000,,I can't think of anyone better suited \Nto test Masayuki's true strength.
+Dialogue: 0,0:18:36.28,0:18:38.39,Main,Soka,0000,0000,0000,,Now... begin!
+Dialogue: 0,0:18:38.39,0:18:41.08,Main,Gobta,0000,0000,0000,,I'm not the same ol' Gobta today!
+Dialogue: 0,0:18:45.60,0:18:47.38,Main,Lion Mask,0000,0000,0000,,Don't make me laugh, boy.
+Dialogue: 0,0:18:47.38,0:18:49.60,Main,Lion Mask,0000,0000,0000,,Take my advice and withdraw \Nfrom this match right—
+Dialogue: 0,0:18:49.60,0:18:51.60,Main,Gobta,0000,0000,0000,,Ranga, I'm counting on ya!
+Dialogue: 0,0:18:51.60,0:18:53.06,Main,Ranga,0000,0000,0000,,Right! Got it!
+Dialogue: 0,0:18:55.92,0:18:57.52,Main,Lion Mask,0000,0000,0000,,Tiger Talon!
+Dialogue: 0,0:18:59.46,0:19:01.52,Main,Lion Mask,0000,0000,0000,,Take that! And that! And that!
+Dialogue: 0,0:19:03.30,0:19:05.44,Main,SpectatorD,0000,0000,0000,,Oh, come on! Running away again?!
+Dialogue: 0,0:19:05.44,0:19:06.87,Main,SpectatorC,0000,0000,0000,,Fight him already!
+Dialogue: 0,0:19:06.87,0:19:08.74,Main,Gobta,0000,0000,0000,,I {\i1}am{\i0} fighting!
+Dialogue: 0,0:19:08.74,0:19:09.91,Main,Gobta,0000,0000,0000,,Well, Ranga is!
+Dialogue: 0,0:19:15.76,0:19:17.54,Main,Lion Mask,0000,0000,0000,,Elephant Stampede!
+Dialogue: 0,0:19:19.60,0:19:22.76,Main,Soka,0000,0000,0000,,Lion Mask is shooting his aura \Nin a rapid-fire barrage from the sky!
+Dialogue: 0,0:19:22.76,0:19:25.41,Main,Soka,0000,0000,0000,,Are Gobta and Ranga left \Nwith nowhere to run?!
+Dialogue: 0,0:19:27.37,0:19:29.97,Main,Roka,0000,0000,0000,,R-Ranga has fled out of bounds?!
+Dialogue: 0,0:19:29.97,0:19:30.82,Main,Lion Mask,0000,0000,0000,,Huh?
+Dialogue: 0,0:19:30.82,0:19:32.72,Main,Gobta,0000,0000,0000,,He's open! Get him!
+Dialogue: 0,0:19:35.12,0:19:37.23,Main,Lion Mask,0000,0000,0000,,But you were just out of bounds!
+Dialogue: 0,0:19:38.91,0:19:42.48,Main,Diablo,0000,0000,0000,,Summoning the same beast a second time \Nis not against the rules.
+Dialogue: 0,0:19:42.48,0:19:45.36,Main,Rimuru,0000,0000,0000,,Gobta really thought that far ahead?
+Dialogue: 0,0:19:46.65,0:19:49.11,Main,Soka,0000,0000,0000,,Ranga takes advantage \Nof the opening to attack!
+Dialogue: 0,0:19:49.11,0:19:51.55,Main,Soka,0000,0000,0000,,But Lion Mask has dodged it, as well!
+Dialogue: 0,0:19:51.86,0:19:54.40,Main,Lion Mask,0000,0000,0000,,So it's the wolf I should \Nbe watching out for!
+Dialogue: 0,0:19:54.80,0:19:58.55,Main,Soka,0000,0000,0000,,O-Oh, my! Lion Mask's face \Nhas been revealed!
+Dialogue: 0,0:19:58.55,0:20:01.56,Main,Soka,0000,0000,0000,,His mask is what Gobta was after!
+Dialogue: 0,0:20:01.56,0:20:03.84,Main,Gobta,0000,0000,0000,,Now both your hands are out of commission!
+Dialogue: 0,0:20:04.10,0:20:06.81,Main,Gobta,0000,0000,0000,,Take this! Icicle Lance!
+Dialogue: 0,0:20:08.73,0:20:10.48,Main,Lion Mask,0000,0000,0000,,Tsk! Crafty bastard!
+Dialogue: 0,0:20:10.48,0:20:13.40,Main,Soka,0000,0000,0000,,Lion Mask is trying his hardest \Nto keep his identity hidden,
+Dialogue: 0,0:20:13.40,0:20:15.40,Main,Soka,0000,0000,0000,,but now he's completely on the defensive!
+Dialogue: 0,0:20:15.40,0:20:18.12,Main,SpectatorA,0000,0000,0000,,Wh-What kinda cowardly \Nfighting style is that?!
+Dialogue: 0,0:20:18.12,0:20:19.90,Main,SpectatorB,0000,0000,0000,,Take this fight seriously!
+Dialogue: 0,0:20:19.90,0:20:21.65,Main,Gobta,0000,0000,0000,,Oh, shut up!
+Dialogue: 0,0:20:21.65,0:20:24.04,Main,Gobta,0000,0000,0000,,In this world, winning is all that counts!
+Dialogue: 0,0:20:24.04,0:20:26.40,Main,Gobta,0000,0000,0000,,That's what Great Rimuru said, too!
+Dialogue: 0,0:20:27.04,0:20:28.20,Main,Alice,0000,0000,0000,,He would.
+Dialogue: 0,0:20:28.20,0:20:30.12,Main,Kenya,0000,0000,0000,,That definitely sounds like him.
+Dialogue: 0,0:20:31.44,0:20:33.63,Italics,Rimuru,0000,0000,0000,,Please don't drag me into this.
+Dialogue: 0,0:20:34.43,0:20:35.89,Main,Lion Mask,0000,0000,0000,,All right, I get it.
+Dialogue: 0,0:20:35.89,0:20:38.63,Main,Lion Mask,0000,0000,0000,,I'll give the two of you \Na tactical win this time.
+Dialogue: 0,0:20:40.02,0:20:42.22,Main,Lion Mask,0000,0000,0000,,I withdraw from this match.
+Dialogue: 0,0:20:44.84,0:20:45.82,Main,Diablo,0000,0000,0000,,The match is over!
+Dialogue: 0,0:20:45.82,0:20:47.36,Main,Soka,0000,0000,0000,,What an upset!
+Dialogue: 0,0:20:47.36,0:20:49.60,Main,Soka,0000,0000,0000,,No one could have expected this!
+Dialogue: 0,0:20:49.95,0:20:52.28,Main,Soka,0000,0000,0000,,Gobta is the winner!
+Dialogue: 0,0:20:52.56,0:20:53.60,Main,Gobta,0000,0000,0000,,I did it!
+Dialogue: 0,0:20:54.98,0:20:58.10,Main,Soka,0000,0000,0000,,And this concludes today's matches!
+Dialogue: 0,0:21:00.61,0:21:05.88,Main,Soka,0000,0000,0000,,Tomorrow's final will be Hero Masayuki \Nversus Elite Four candidate Gobta!
+Dialogue: 0,0:21:05.88,0:21:07.43,Main,Soka,0000,0000,0000,,Look forward to it!
+Dialogue: 0,0:21:08.02,0:21:11.88,Main,Soka,0000,0000,0000,,This has been your host, Soka!
+Dialogue: 0,0:21:21.55,0:21:22.88,Main,Alice,0000,0000,0000,,That was incredible!
+Dialogue: 0,0:21:22.88,0:21:26.92,Main,Alice,0000,0000,0000,,Master Masayuki looked so amazing, \Neven just standing there!
+Dialogue: 0,0:21:26.92,0:21:29.36,Main,Gail,0000,0000,0000,,I think I liked Lion Mask more.
+Dialogue: 0,0:21:29.36,0:21:32.88,Main,Kenya,0000,0000,0000,,I liked Geld! Those two were just unreal!
+Dialogue: 0,0:21:33.28,0:21:36.39,Main,Tiss,0000,0000,0000,,Oh, Sir Lion Mask...
+Dialogue: 0,0:21:37.44,0:21:39.98,Main,Carrion,0000,0000,0000,,It looks like they've seen how awesome I am.
+Dialogue: 0,0:21:40.40,0:21:42.02,Main,Carrion,0000,0000,0000,,Those kids have good eyes.
+Dialogue: 0,0:21:42.21,0:21:45.35,Main,Milim,0000,0000,0000,,What are you talking about? \NYou couldn't even win!
+Dialogue: 0,0:21:53.12,0:21:55.62,Main,Shion,0000,0000,0000,,It seems the excitement \Nstill hasn't died down.
+Dialogue: 0,0:21:55.80,0:21:58.08,Main,Mjöllmile,0000,0000,0000,,The stalls have been flooded \Nwith customers, too!
+Dialogue: 0,0:21:58.08,0:22:00.38,Main,Mjöllmile,0000,0000,0000,,They say they're making insane profits!
+Dialogue: 0,0:22:00.64,0:22:02.88,Main,Rimuru,0000,0000,0000,,The kids were happy, too.
+Dialogue: 0,0:22:02.88,0:22:05.45,Main,Rimuru,0000,0000,0000,,I guess the second day turned \Nout pretty successful, too.
+Dialogue: 0,0:22:05.99,0:22:11.22,Main,Rimuru,0000,0000,0000,,But I can't believe Masayuki's opponent \Nin the final is gonna be Gobta.
+Dialogue: 0,0:22:12.35,0:22:16.49,Flashback,Hinata,0000,0000,0000,,Oh? But I think that Gobta boy \Nshows a great deal of promise.
+Dialogue: 0,0:22:16.79,0:22:18.39,Flashback,Rimuru,0000,0000,0000,,Huh? You mean...
+Dialogue: 0,0:22:19.58,0:22:23.66,Flashback,Hinata,0000,0000,0000,,I'm saying Masayuki-kun might \Njust lose tomorrow's match.
+Dialogue: 0,0:22:27.15,0:22:28.18,Main,Benimaru,0000,0000,0000,,Great Rimuru?
+Dialogue: 0,0:22:28.40,0:22:31.92,Main,Rimuru,0000,0000,0000,,Hey, I recognize Gobta's talents, too.
+Dialogue: 0,0:22:31.92,0:22:36.16,Main,Rimuru,0000,0000,0000,,He might even have some new power \Nawaken while fighting the Hero.
+Dialogue: 0,0:22:36.89,0:22:40.32,Main,Rimuru,0000,0000,0000,,But I mean... He's {\i1}Gobta{\i0}.
+Dialogue: 0,0:22:43.48,0:22:46.43,Italics,Rimuru,0000,0000,0000,,I feel like Raphael-san was \Nabout to say something again...
+Dialogue: 0,0:22:49.52,0:22:50.84,Main,Gazel,0000,0000,0000,,Did I keep you waiting?
+Dialogue: 0,0:24:24.98,0:24:25.98,Italics_Top,Raphael,0000,0000,0000,,Next time,
+Dialogue: 0,0:24:25.98,0:24:27.84,Italics_Top,Raphael,0000,0000,0000,,"Settling the Score with the Hero."
+Dialogue: 0,0:24:25.98,0:24:29.98,Next_Ep_Title,Title,0000,0000,0000,,{\fad(975,0)\bord0\u1\c&HC1DDE3&}Settling the Score{\u0} {\c&H001858&\bord1}with the Hero
+
+ 
